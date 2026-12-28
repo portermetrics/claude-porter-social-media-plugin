@@ -1,0 +1,30 @@
+{
+  "name": "porter-social-media",
+  "displayName": "Social Media by Porter Metrics",
+  "version": "0.1.0",
+  "license": "LicenseRef-Proprietary",
+  "description": "Compare organic social media performance across Instagram, Facebook, TikTok and LinkedIn. Identify posts worth repeating and draft a content calendar for the next week.",
+  "author": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com",
+    "email": "support@portermetrics.com"
+  },
+  "homepage": "https://mcp.portermetrics.com/install",
+  "repository": "https://github.com/portermetrics/claude-porter-social-media-plugin",
+  "keywords": [
+    "social-media",
+    "social-media-analytics",
+    "instagram",
+    "facebook",
+    "tiktok",
+    "linkedin",
+    "content-calendar",
+    "drafts",
+    "engagement"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://portermetrics.com/en/privacy-policy/",
+  "termsOfServiceUrl": "https://portermetrics.com/en/tos/",
+  "supportUrl": "https://help.portermetrics.com/",
+  "documentationUrl": "https://help.portermetrics.com/en/articles/180-how-to-connect-porter-to-claude-mcp"
+}

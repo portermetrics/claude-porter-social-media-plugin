@@ -1,0 +1,28 @@
+{
+  "name": "porter-social-media",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-social-media",
+      "displayName": "Social Media by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Compare organic social media performance across Instagram, Facebook, TikTok and LinkedIn. Identify posts worth repeating and draft a content calendar for the next week.",
+      "category": "marketing",
+      "tags": [
+        "social-media",
+        "social-media-analytics",
+        "instagram",
+        "facebook",
+        "tiktok",
+        "linkedin"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-social-media-plugin"
+    }
+  ]
+}
