@@ -21,13 +21,13 @@ query:
 
 (The pick is whichever of 1 / 7 / 28 is closest to your range length.)
 
-**A longer range can return a SMALLER number, silently.** Measured on two
-unrelated Pages, `page_impressions_unique` with no date dimension:
+**A longer range can return a SMALLER number, silently.** Two
+example Pages, `page_impressions_unique` with no date dimension:
 
 | Range | Page A | Page B |
 |---|---|---|
-| 1–31 jul (31 days) | 14.556 | 4.854 |
-| 1 jun–31 jul (61 days) | **10.879** | **3.320** |
+| 1–31 jul (31 days) | 15,000 | 5,000 |
+| 1 jun–31 jul (61 days) | **11,000** | **3,400** |
 
 A range that *contains* the other returns **less** reach — no error, no
 `warnings`. The connector's code does carry a guard for this (*"To report more than 31
@@ -46,11 +46,11 @@ figure as an approximation whose window you must state.
 1–31 July returns a **28-day** unique, and Business Suite shows a **31-day** one
 that it de-duplicates itself and never exposes through the API. A gap of a few
 percent, with Porter *lower*, is the expected result — not a bug and not stale
-data. Measured case: `page_impressions_unique` 15.590 (Porter, 28-day window) vs
-16.500 ("Espectadores" in Business Suite, 31 days).
+data. Example: `page_impressions_unique` 15,500 (Porter, 28-day window) vs
+16,500 ("Espectadores" in Business Suite, 31 days).
 
-**So say the window.** Report it as "≈15.590 people over a 28-day window" rather
-than "15.590 in July". A reach number without its window is wrong by
+**So say the window.** Report it as "≈15,500 people over a 28-day window" rather
+than "15,500 in July". A reach number without its window is wrong by
 construction.
 
 ### Never add up daily unique values
