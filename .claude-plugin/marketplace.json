@@ -22,7 +22,8 @@
         "linkedin"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-social-media-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-social-media-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
