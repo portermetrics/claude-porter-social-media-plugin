@@ -16,6 +16,7 @@ One view of every network you manage. Claude compares Instagram, Facebook, TikTo
 
 - **Commands:** `connect`, `performance`, `audit`, `report`, `export`, `compare-networks` and `content-plan`.
 - **Skills:** instagram insights reporting, instagram insights audit, instagram insights publishing and comments, facebook insights reporting, facebook insights audit, facebook insights publishing and comments, tiktok insights reporting, tiktok insights audit, tiktok insights publishing and comments, youtube reporting, youtube audit, youtube video management, linkedin pages reporting, linkedin pages audit, linkedin pages publishing and social media comparison, and Porter setup with blends, exports and reports.
+- **From Porter's skill gallery:** `linkedin-template-giveaway-post-writer`, `social-media-content-brief-writer`, `short-form-video-script-interview`, `short-form-video-storyboard`, `youtube-script-writer`, `youtube-transcript-scraper`.
 - **Agents:** an analyst and a change reviewer. Neither of them changes anything.
 
 ## What it can do in your account
@@ -40,7 +41,7 @@ Claude asks before publishing, spending or deleting. You can keep approval on fo
 
 ## Data
 
-Your questions go to Porter's server, and Porter queries the platform to answer them. The plugin runs no code on your computer and has no hooks. See the [privacy policy](https://portermetrics.com/en/privacy-policy/) and the [terms](https://portermetrics.com/en/tos/).
+Your questions go to Porter's server, and Porter queries the platform to answer them. The plugin installs no programs on your computer and has no hooks. To upload a file, Claude runs one short upload step that sends it to Porter or its file storage, and only for a file you choose. See the [privacy policy](https://portermetrics.com/en/privacy-policy/) and the [terms](https://portermetrics.com/en/tos/).
 
 ## Get started
 

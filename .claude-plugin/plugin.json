@@ -1,7 +1,7 @@
 {
   "name": "porter-social-media",
   "displayName": "Social Media by Porter Metrics",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "LicenseRef-Proprietary",
   "description": "Compare organic social media performance across Instagram, Facebook, TikTok and LinkedIn. Identify posts worth repeating and draft a content calendar for the next week.",
   "author": {
